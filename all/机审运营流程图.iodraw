@@ -1,0 +1,300 @@
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="24.7.17">
+  <diagram id="piCVT0GnAEzMvJrsj3AD" name="Page-1">
+    <mxGraphModel dx="1687" dy="2044" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="583" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-83" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-2" target="3dZIqmt5XigtVdGqJ5Rh-82" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-2" value="业务反馈线上真实用户数据（含客诉）" style="rounded=0;whiteSpace=wrap;align=center;fontSize=11;fillColor=#f5f5f5;fillStyle=auto;strokeColor=#666666;gradientColor=#b3b3b3;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="110" y="-810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-91" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-3" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="-680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-3" value="模拟攻防发现风险case" style="rounded=0;whiteSpace=wrap;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="110" y="-710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-143" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-4" target="3dZIqmt5XigtVdGqJ5Rh-145" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="310" y="-460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-4" value="日常诺亚工单反馈" style="rounded=0;whiteSpace=wrap;fontSize=11;fillColor=#f8cecc;gradientColor=#ea6b66;strokeColor=#b85450;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="110" y="-490" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-95" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-63" target="3dZIqmt5XigtVdGqJ5Rh-94" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-63" value="人审团队每日标注数据" style="rounded=0;whiteSpace=wrap;fontSize=11;fillColor=#fff2cc;strokeColor=#d6b656;gradientColor=#ffd966;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="110" y="-910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-69" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-70" target="3dZIqmt5XigtVdGqJ5Rh-66" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="500" y="-880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-77" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-74" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380.0588235294117" y="-910" as="sourcePoint" />
+            <mxPoint x="380" y="-1010" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="380" y="-985" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-81" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-66" target="3dZIqmt5XigtVdGqJ5Rh-80" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-66" value="机审策略处置优化" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="630" y="-910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-71" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-94" target="3dZIqmt5XigtVdGqJ5Rh-70" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="-880" as="sourcePoint" />
+            <mxPoint x="630" y="-880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-70" value="红线当日闭环" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ff0000;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="490" y="-895" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-79" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-74" target="3dZIqmt5XigtVdGqJ5Rh-66" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="700" y="-985" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-74" value="非红线排期优化" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="490" y="-1000" width="100" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-80" value="机审运营验收效果闭环" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="830" y="-910" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-85" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-86" target="3dZIqmt5XigtVdGqJ5Rh-84" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-82" value="机审运营确定误判漏放原因" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="320" y="-810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-89" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-84" target="3dZIqmt5XigtVdGqJ5Rh-88" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-84" value="机审策略处置优化" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;shadow=0;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="630" y="-810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-87" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-82" target="3dZIqmt5XigtVdGqJ5Rh-86" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="-780" as="sourcePoint" />
+            <mxPoint x="630" y="-780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-86" value="无特殊情况当日闭环" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontColor=#ff0000;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="500" y="-795" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-88" value="机审运营验收效果闭环" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="830" y="-810" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-94" value="机审运营确认&lt;br&gt;是否红线" style="rhombus;whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="320" y="-920" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-99" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-100" target="3dZIqmt5XigtVdGqJ5Rh-98" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-114" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-97" target="3dZIqmt5XigtVdGqJ5Rh-112" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-97" value="机审运营确认&lt;br&gt;误漏放原因" style="rhombus;whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="320" y="-720" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-111" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-98" target="3dZIqmt5XigtVdGqJ5Rh-110" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-98" value="机审策略处置优化" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;shadow=0;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="630" y="-710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-101" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-97" target="3dZIqmt5XigtVdGqJ5Rh-100" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="-680" as="sourcePoint" />
+            <mxPoint x="630" y="-680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-100" value="机审策略可调整优化" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="490" y="-695" width="70" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-110" value="模拟攻防验收效果闭环" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="830" y="-710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-115" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-112" target="3dZIqmt5XigtVdGqJ5Rh-113" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-112" value="机审能力缺失或是机审能力本身需要优化" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="445" y="-595" width="150" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-119" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-113" target="3dZIqmt5XigtVdGqJ5Rh-118" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-113" value="机审策略提需&lt;br&gt;防火墙优化" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;shadow=0;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="630" y="-610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-121" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-118" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1030" y="-580.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-118" value="防火墙接受需求&lt;br&gt;进行评估排期" style="whiteSpace=wrap;fontSize=11;fillColor=#ffcd28;strokeColor=#d79b00;rounded=0;shadow=0;gradientColor=#ffa500;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="830" y="-610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-127" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-124" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1250" y="-580.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-124" value="优化模型策略或&lt;br&gt;新增能力" style="whiteSpace=wrap;fontSize=11;fillColor=#ffcd28;strokeColor=#d79b00;rounded=0;gradientColor=#ffa500;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1030" y="-610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-130" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-128" target="3dZIqmt5XigtVdGqJ5Rh-129" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-135" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-128" target="3dZIqmt5XigtVdGqJ5Rh-124" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="-460" />
+              <mxPoint x="1090" y="-460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-128" value="模型策略优化或&lt;br&gt;新增能力上线" style="rhombus;whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1250" y="-620" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-129" value="上线真实环境后机审运营进行观察" style="whiteSpace=wrap;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;rounded=0;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1520" y="-610" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-140" value="机审运营验收效果未通过" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=11;fontColor=#008a18;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1120" y="-490" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-141" value="机审运营验收效果通过" style="text;align=center;verticalAlign=middle;rounded=0;fontSize=11;fontColor=#008a18;fontFamily=Helvetica;html=1;fontStyle=1;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="1360" y="-610" width="170" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-147" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-145" target="3dZIqmt5XigtVdGqJ5Rh-149" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="595" y="-460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-159" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-145" target="3dZIqmt5XigtVdGqJ5Rh-158" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="-340" />
+              <mxPoint x="890" y="-340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-145" value="机审运营确认&lt;br&gt;误漏放原因" style="rhombus;whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="320" y="-500" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-148" value="机审策略或者标准问题" style="text;whiteSpace=wrap;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="465" y="-490" width="140" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-157" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" source="3dZIqmt5XigtVdGqJ5Rh-149" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="830" y="-460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-149" value="机审策略处置优化" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#f8cecc;strokeColor=#b85450;shadow=0;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="630" y="-490" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-158" value="机审运营验收效果后&lt;br&gt;工单闭环" style="whiteSpace=wrap;fontSize=11;rounded=0;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="830" y="-490" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-160" value="符合机审拦截标准或非安全问题" style="text;whiteSpace=wrap;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="520" y="-370" width="170" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-161" value="" style="rounded=0;whiteSpace=wrap;fillColor=#d5e8d4;strokeColor=#82b366;gradientColor=#97d077;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-1115" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-162" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-161" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-1105" as="sourcePoint" />
+            <mxPoint x="980" y="-795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-163" value="机审运营" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-1120" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-164" value="" style="rounded=0;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-1085" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-165" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-164" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-1075" as="sourcePoint" />
+            <mxPoint x="980" y="-765" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-166" value="机审策略" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-1090" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-167" value="" style="rounded=0;whiteSpace=wrap;fillColor=#ffcd28;strokeColor=#d79b00;gradientColor=#ffa500;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-1055" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-168" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-167" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-1045" as="sourcePoint" />
+            <mxPoint x="980" y="-735" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-169" value="防火墙" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-1060" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-170" value="" style="rounded=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#6c8ebf;gradientColor=#7ea6e0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-1025" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-171" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-170" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-1015" as="sourcePoint" />
+            <mxPoint x="980" y="-705" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-172" value="模拟攻防" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-1030" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-175" value="" style="rounded=0;whiteSpace=wrap;fillColor=#fff2cc;strokeColor=#d6b656;gradientColor=#ffd966;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-995" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-176" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-175" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-985" as="sourcePoint" />
+            <mxPoint x="980" y="-675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-177" value="人审团队" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-1000" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-181" value="" style="rounded=0;whiteSpace=wrap;fillColor=#f5f5f5;strokeColor=#666666;gradientColor=#b3b3b3;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-965" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-182" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-181" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-955" as="sourcePoint" />
+            <mxPoint x="980" y="-645" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-183" value="业务反馈" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-970" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-184" value="诺亚工单" style="text;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1540" y="-940" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-185" value="" style="rounded=0;whiteSpace=wrap;fillColor=#f8cecc;strokeColor=#b85450;gradientColor=#ea6b66;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1440" y="-935" width="50" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="3dZIqmt5XigtVdGqJ5Rh-186" value="" style="endArrow=none;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Helvetica;html=1;fontStyle=1" parent="1" target="3dZIqmt5XigtVdGqJ5Rh-185" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1540" y="-925" as="sourcePoint" />
+            <mxPoint x="980" y="-615" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
